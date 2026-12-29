@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "id": "case_overbilling_fx",
+      "title": "Case 1: Cross-Border Overbilling, Shortage & FX Markup",
+      "badge": "HIGH RISK \u00b7 $2,878.10 DIRECT OVERBILL + FX MARKUP",
+      "summary": "Shenzhen Apex inflated SKU-AP-201 unit price by +12%, applied 15% tax instead of 10% KR VAT, embedded a 4.5% FX markup (1,495 vs ~1,430 KRW/USD), and delivered 8 damaged/short units.",
+      "documents": {
+        "po": "case_overbilling_fx/01_purchase_order.png",
+        "invoice": "case_overbilling_fx/02_vendor_invoice.png",
+        "packing_list": "case_overbilling_fx/03_packing_list.png"
+      }
+    },
+    {
+      "id": "case_self_healing",
+      "title": "Case 2: Handwritten Rebate & Self-Healing Recovery",
+      "badge": "SELF-HEALING DEMO",
+      "summary": "Scanned invoice has a printed line price ($62.50) conflicting with the amended total ($5,148). Deterministic Decimal audit catches the mismatch and triggers a targeted Nemotron-3.5-Super-VL re-read of the handwritten rebate stamp.",
+      "documents": {
+        "po": "case_self_healing/01_purchase_order.png",
+        "invoice": "case_self_healing/02_vendor_invoice.png",
+        "packing_list": "case_self_healing/03_packing_list.png"
+      }
+    },
+    {
+      "id": "case_clean_match",
+      "title": "Case 3: Clean 3-Way Match (Auto-Approve)",
+      "badge": "CLEAN \u00b7 READY TO PAY",
+      "summary": "All quantities, unit prices, and 10% South Korea VAT match across PO, Invoice, and Packing List. Ready for instant Composio ledger archival.",
+      "documents": {
+        "po": "case_clean_match/01_purchase_order.png",
+        "invoice": "case_clean_match/02_vendor_invoice.png",
+        "packing_list": "case_clean_match/03_packing_list.png"
+      }
+    }
+  ]
+}
